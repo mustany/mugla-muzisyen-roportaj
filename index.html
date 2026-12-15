@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muğla Müzisyen Platformu • Dijital Röportaj Serisi — Sahne Sizin!</title>
+
+  <!-- Tek satırlık yönlendirme hedefi (sonraki Apps Script sürümlerinde yalnızca bu adres güncellenir): -->
+  <meta http-equiv="refresh" content="0;url=https://script.google.com/macros/s/AKfycbw1BRWa4k4yNk8ffcHNlDWcThPBxgyMK8ZTi2wMNfKV9FQjVJewDbzgSOEdW9bmXnlA/exec" />
+
+  <!-- Open Graph / Facebook Link Kartı Etiketleri (1200x630 — 1.91:1 kırpmasız önizleme) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:site_name" content="Muğla Müzisyen Platformu" />
+  <meta property="og:title" content="Muğla Müzisyen Platformu • Dijital Röportaj Serisi — Sahne Sizin!" />
+  <meta property="og:description" content="Muğla’da müziğe emek veren sanatçılarımızı, enstrüman ustalarımızı, söz yazarlarımızı, bestecilerimizi, stüdyo ve sahne emekçilerimizi özel bir gazete röportajıyla topluluğumuzla buluşturuyoruz. Hemen katılın!" />
+  <meta property="og:url" content="https://mustany.github.io/mugla-muzisyen-roportaj/" />
+  <meta property="og:image" content="https://mustany.github.io/mugla-muzisyen-roportaj/Roportaj-Davet-Kart.jpg" />
+  <meta property="og:image:secure_url" content="https://mustany.github.io/mugla-muzisyen-roportaj/Roportaj-Davet-Kart.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Muğla Müzisyen Platformu Dijital Röportaj Serisi — Sahne Sizin, Hikâyenizi Muğla Duysun!" />
+
+  <!-- Twitter / X Card Etiketleri -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Muğla Müzisyen Platformu • Dijital Röportaj Serisi — Sahne Sizin!" />
+  <meta name="twitter:description" content="Muğla’da müziğe emek veren sanatçılarımızı, enstrüman ustalarımızı, söz yazarlarımızı, bestecilerimizi, stüdyo ve sahne emekçilerimizi özel bir gazete röportajıyla topluluğumuzla buluşturuyoruz. Hemen katılın!" />
+  <meta name="twitter:image" content="https://mustany.github.io/mugla-muzisyen-roportaj/Roportaj-Davet-Kart.jpg" />
+
+  <script>
+    // Tek satırlık yönlendirme hedefi:
+    var TARGET_URL = "https://script.google.com/macros/s/AKfycbw1BRWa4k4yNk8ffcHNlDWcThPBxgyMK8ZTi2wMNfKV9FQjVJewDbzgSOEdW9bmXnlA/exec";
+    try {
+      window.location.replace(TARGET_URL);
+    } catch (e) {
+      window.location.href = TARGET_URL;
+    }
+  </script>
+
+  <style>
+    :root {
+      --paper: #F6F2E8;
+      --card: #FCF9F2;
+      --green: #183A2B;
+      --green-deep: #112B20;
+      --gold: #B59449;
+      --gold-light: #D7BC78;
+      --ink: #1E2521;
+      --muted: #4D5852;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      background-color: var(--paper);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .sheet {
+      width: min(560px, 92vw);
+      margin: 24px auto;
+      background: var(--card);
+      border: 2px solid var(--gold);
+      box-shadow: 0 12px 32px rgba(17, 43, 32, 0.14);
+      padding: 28px 24px 24px;
+      text-align: center;
+      position: relative;
+    }
+    .sheet::before {
+      content: "";
+      position: absolute;
+      inset: 6px;
+      border: 1px solid rgba(181, 148, 73, 0.45);
+      pointer-events: none;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--green);
+      color: var(--gold-light);
+      border: 1.5px solid var(--gold);
+      border-radius: 999px;
+      padding: 6px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(22px, 5vw, 28px);
+      line-height: 1.22;
+      color: var(--green);
+    }
+    p {
+      margin: 0 0 22px;
+      font-size: 15.5px;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 54px;
+      padding: 14px 24px;
+      background: var(--green);
+      color: #F7F3EA;
+      border: 2px solid var(--gold);
+      border-radius: 999px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-decoration: none;
+      box-shadow: 0 6px 16px rgba(17, 43, 32, 0.22);
+      position: relative;
+      z-index: 1;
+    }
+    .cta-btn:active {
+      background: var(--green-deep);
+      transform: scale(0.99);
+    }
+    .foot {
+      margin-top: 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 12.5px;
+      color: #7A5F23;
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <div class="badge">DİJİTAL RÖPORTAJ SERİSİ</div>
+    <h1>Sahne Sizin, Hikâyenizi Muğla Duysun!</h1>
+    <p>Canlı röportaj sihirbazına yönlendiriliyorsunuz. Uygulama içi tarayıcı yönlendirmeyi bekletirse aşağıdaki düğmeye dokunarak hemen başlayabilirsiniz.</p>
+    <a class="cta-btn" id="fallbackBtn" href="https://script.google.com/macros/s/AKfycbw1BRWa4k4yNk8ffcHNlDWcThPBxgyMK8ZTi2wMNfKV9FQjVJewDbzgSOEdW9bmXnlA/exec" rel="noopener">Röportajı Başlat →</a>
+    <div class="foot">Muğla Müzisyen Platformu • Müzik &amp; Kültür &amp; Sanat Arşivi</div>
+  </main>
+  <script>
+    var btn = document.getElementById("fallbackBtn");
+    if (btn && typeof TARGET_URL === "string" && TARGET_URL) {
+      btn.href = TARGET_URL;
+    }
+  </script>
+</body>
+</html>
